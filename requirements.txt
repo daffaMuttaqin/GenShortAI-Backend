@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+yt-dlp
+ffmpeg-python
+sentence-transformers
+torch
+transformers
+whisper
+opencv-python
+numpy
+python-multipart
